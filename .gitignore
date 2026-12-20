@@ -1,0 +1,12 @@
+# Сгенерированное
+tests/_bundle.luau
+tests/_harness.luau
+dist/*.rbxlx
+dist/*.rbxl
+.rojo/
+*.rbxl.lock
+
+# Служебное
+__pycache__/
+*.pyc
+_tools/
