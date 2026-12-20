@@ -1,0 +1,96 @@
+{
+  "name": "FortBattle",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "FortBattle": {
+        "$path": "src/shared"
+      }
+    },
+
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "FortBattle": {
+        "$path": "src/server"
+      }
+    },
+
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$properties": {
+        "CharacterWalkSpeed": 18,
+        "CharacterJumpPower": 50,
+        "EnableMouseLockOption": false
+      },
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "FortBattle": {
+          "$path": "src/client"
+        }
+      }
+    },
+
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "Gravity": 196.2
+      },
+      "Baseplate": {
+        "$className": "Part",
+        "$properties": {
+          "Anchored": true,
+          "Size": [400, 4, 400],
+          "Position": [0, -3, 0],
+          "Color": [0.043, 0.031, 0.106],
+          "Material": "Slate",
+          "TopSurface": "Smooth",
+          "BottomSurface": "Smooth",
+          "LeftSurface": "Smooth",
+          "RightSurface": "Smooth",
+          "FrontSurface": "Smooth",
+          "BackSurface": "Smooth",
+          "CastShadow": false
+        }
+      },
+      "SpawnLocation": {
+        "$className": "SpawnLocation",
+        "$properties": {
+          "Anchored": true,
+          "Size": [12, 1, 12],
+          "Position": [0, 1, 0],
+          "Transparency": 1,
+          "Neutral": true,
+          "Duration": 0,
+          "Enabled": true,
+          "CanCollide": true,
+          "Material": "SmoothPlastic",
+          "TopSurface": "Smooth",
+          "BottomSurface": "Smooth"
+        }
+      }
+    },
+
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Ambient": [0.227, 0.18, 0.376],
+        "OutdoorAmbient": [0.282, 0.22, 0.455],
+        "Brightness": 2,
+        "ClockTime": 1.2,
+        "GlobalShadows": true,
+        "EnvironmentDiffuseScale": 0.55,
+        "EnvironmentSpecularScale": 0.6,
+        "ExposureCompensation": 0.15
+      }
+    },
+
+    "SoundService": {
+      "$className": "SoundService",
+      "$properties": {
+        "RespectFilteringEnabled": true
+      }
+    }
+  }
+}

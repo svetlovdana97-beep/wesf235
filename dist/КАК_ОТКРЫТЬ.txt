@@ -1,0 +1,23 @@
+как открыть FortBattle в Roblox Studio
+=====================================
+
+Вариант 1 (самый простой):
+  1. Двойной клик по FortBattle.rbxl  (бинарный place-файл, Studio его открывает нативно)
+     или в Studio: File -> Open from File... -> FortBattle.rbxl
+  2. Нажми Play (F5). Ты в лобби, интерфейс откроется сам.
+  3. Чтобы работало сохранение прогресса:
+     Home -> Game Settings -> Security -> включи "Enable Studio Access to API Services".
+
+Вариант 2:
+  Открой FortBattle.rbxlx (XML-версия того же места). Содержимое идентичное.
+
+Опубликовать в Roblox:
+  File -> Publish to Roblox As... -> создать новый опыт.
+
+Если Studio не открывает файл:
+  - обнови Roblox Studio (лаунчер сам обновляет),
+  - либо пересобери из исходников: в папке проекта выполни
+      rojo build default.project.json -o dist/FortBattle.rbxl
+    (rojo: github.com/rojo-rbx/rojo/releases)
+
+Подробности - в README.md в папке выше.
